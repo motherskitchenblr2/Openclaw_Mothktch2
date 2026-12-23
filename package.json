@@ -2368,7 +2368,7 @@
     "playwright": "1.63.0",
     "postcss": "8.5.28",
     "postcss-lit": "1.4.1",
-    "postcss-selector-parser": "7.1.6",
+    "postcss-selector-parser": "7.1.8",
     "shiki": "4.4.3",
     "signal-utils": "0.21.1",
     "sigstore": "5.0.0",
